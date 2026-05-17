@@ -1,0 +1,22 @@
+<h1 class="p-1">TODO FORM</h1>
+<div class="card">
+    <div class="card-body">
+        <div class="form-group">
+            <label for="title">Title</label>
+            <input #title type="text" class="form-control">
+        </div>
+        <div class="form-group">
+            <label for="content">Content</label>
+            <input #content type="text" class="form-control">
+        </div>
+        <div class="d-flex justify-content-between">
+            <button 
+            (click)="onAddPost()"
+            *ngIf="!isineditmode"
+            mat-raised-button color="primary" class="w-100">Add Post</button>
+            <button 
+            *ngIf="isineditmode"
+            mat-raised-button color="primary" class="w-100">Update Post</button>
+        </div>
+    </div>
+</div>
